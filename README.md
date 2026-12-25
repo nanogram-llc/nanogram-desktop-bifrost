@@ -4,7 +4,7 @@ Official downloads for nanogram Desktop Bifrost (Windows)
 マルチモニターの Windows 11 を、もっと気持ちよく。
 
 ## ダウンロード
-下の **Assets** から `BifrostSetup-1.0.0.exe` をダウンロードして実行してください。管理者権限は不要です。
+[最新版のダウンロード](https://github.com/nanogram-llc/nanogram-desktop-bifrost/releases/latest) を開き、**Assets** の `BifrostSetup-(バージョン).exe` を実行してください。管理者権限は不要です。
 
 > 現在のインストーラーにはデジタル署名がありません。「Windows によって PC が保護されました」と表示された場合は、「詳細情報」→「実行」で進めます。
 
@@ -25,7 +25,7 @@ Official downloads for nanogram Desktop Bifrost (Windows)
 Windows 11（64 ビット）
 
 ## English
-Makes Windows 11 nicer to use on multiple monitors. Download `BifrostSetup-1.0.0.exe` from **Assets** below and run it. No administrator rights are needed.
+Makes Windows 11 nicer to use on multiple monitors. Open the [latest release](https://github.com/nanogram-llc/nanogram-desktop-bifrost/releases/latest), then download and run `BifrostSetup-(version).exe` from **Assets**. No administrator rights are needed.
 The installer is not digitally signed yet. If Windows shows "Windows protected your PC", choose **More info** > **Run anyway**.
 Requires Windows 11 (64-bit). All Pro features are free to try for 14 days.
 
